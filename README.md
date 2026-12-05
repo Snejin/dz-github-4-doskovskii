@@ -6,4 +6,4 @@
 - контакты и часы работы;
 [Открыть GitHub] https://github.com/Snejin/dz-github-4-doskovskii
 ## Снимок проекта
-![Главная страница репозитория] (screenshots/home.png)
+! [Главная страница репозитория] (screenshots/home.png)
